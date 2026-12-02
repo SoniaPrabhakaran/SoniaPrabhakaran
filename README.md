@@ -77,7 +77,7 @@ Drop in a sales file and DataSentry returns every duplicate, missing value, form
 | **[AI-Powered Customer Segmentation Dashboard](#)** | RFM-based segmentation with an AI cleaning and visualisation pipeline, a What-If simulator for AOV and purchase frequency, and an "AI vs Analyst" interpretation module | Python · Power BI · AI narratives |
 | **[Retail Sales Performance Dashboard](#)** | End-to-end sales analytics across 50,000+ transactions, identifying the top 15% of products driving 55% of profit and underperforming regions | SQL · Python ETL · Power BI |
 | **[Influencer Campaign ROI Analytics](#)** | Campaign ROI model on a synthetic dataset, built from Python scripts through DAX measures to a Power BI dashboard | Python · Power BI · DAX |
-| **[FlowState: Rule-Based Browser Automation](#)** | Visits business enquiry pages, extracts details, prioritises leads with predefined rules and drafts follow-ups in one dashboard, with no AI API involved | Python · Browser Use |
+| **[FlowState: Rule-Based Browser Automation](https://github.com/SoniaPrabhakaran/Flowstate-browser-automation)** | Visits business enquiry pages, extracts details, prioritises leads with predefined rules and drafts follow-ups in one dashboard, with no AI API involved | Python · Browser Use |
 | **[AI Data Analysis Tool](#)** | Streamlit app for data cleaning, EDA, SQL analytics and AI-generated insights on CSV/Excel uploads | Python · Streamlit · GenAI |
 
 ---
